@@ -9,7 +9,7 @@ List Studi Kasus:
 
 1. Analisis Malware
    Fokus     : Melakukan Analisa malware terhadap sistem website, dan memeriksa semua file berbahaya apa saja yang di tanam di dalam backdoor.
-   Tools     : REMnux dan CyberChef
+   Tools     : REMnux, hexed.it dan CyberChef
 
 2. CTF-BSSN
    Fokus     : Menganalisa skenario berisi serangan cyber yang mengeksploitasi keretanan pada platform WordPress, dan mengenali pola serangan serta jejak dari hacker itu sendiri.
