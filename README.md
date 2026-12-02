@@ -29,5 +29,5 @@ List Studi Kasus:
 
 6. Monitoring Alerts
    Fokus     : Melakukan monitoring alerts endpoind 7/24 dan fixed alerts.
-   Tools     : Sangfor Athena XDR EPP
+   Tools     : Sangfor Athena XDR|EDR
 
