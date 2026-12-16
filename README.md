@@ -23,11 +23,23 @@ List Studi Kasus:
    Fokus     :  Mendeteksi serangan pada service DB server linux dan penggunaan rules wazuh, serta pengoptimalan membaca notifikasi melalui                      telegram bot.
    Tools     : Terminal, BurpSuite, Wazuh Dashboard, dan Telegram
 
-5. Hasil Scan Web dan API
+5. Dokumentasi Deteksi Alerts Web DVWA
+   Fokus     : Mendeteksi celah keamanan dari 17 fitur DVWA dengan tingkat level berbeda mulai dari High-Medium-Low Brute Force|Command Injection|CSRF|File Inclusion|File Upload|Insecure CAPTCHA|SQL Injection|SQL Injection Blind|Weak Session IDs|XSS (DOM)|XSS (Reflected)|XSS (Stored)|CSP Bypass| JavaScript Attack|Open HTTP Redirect|Cryptography|API
+   Tools     : Terminal Linux, BurpSuite Community, Web Browser (DVWA UI)
+
+6. Dokumentasi Implementasi Wazuh dan Grafana
+   Fokus     : Melakukan konfigurasi wazuh dan agent wazuh untuk sistem SIEM IDS, menjadi pusat monitoring dalam mendeteksi alerts server Linux dan Windows dalam kasus ini dokumentasi khusus Linux Server. Grafana dikonfigurasi sebagai pelengkap visualisasi alerts secara real time.
+   Tools     : Terminal Linux
+
+7. Dokumentasi Instalasi Linux Server
+   Fokus     : Menginstal server linux untuk kebutuhan agent wazuh yang akan di monitoring servicenya.
+   Tools     : Terminal Linux
+
+8. Hasil Scan Web dan API
    Fokus     : Melakukan Scanning Vulnerability untuk melihat indikator celah keamanan dan ini aktivitas rutin setiap 3 Bulan sekali.
    Tools     : Nikto, OWASP ZAProxy, Niclei, BurpSuite
 
-6. Monitoring Alerts
+9. Monitoring Alerts
    Fokus     : Melakukan monitoring alerts endpoind 7/24 dan fixed alerts.
    Tools     : Sangfor Athena XDR|EDR
 
