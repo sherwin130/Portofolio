@@ -3,7 +3,7 @@ Kumpulan Laporan Studi Kasus
 
 Halo... repository ini berisi kumpulan studi kasus publik mengenai Wazuh SIEM IDS, Monitoring dan Fixed Alerts, Analisa Malware dan Vulnerability Assesment.
 
-(Catatan: Untuk menjaga kerahasiaan data dan mematuhi kebijakan keamanan, hanya 3 studi kasus pilihan yang telah disanitasi yang ditampilkan di sini. Seluruh indikator sensitif seperti IP internal, nama domain, dan identitas host telah disamarkan).
+(Catatan: Untuk menjaga kerahasiaan data dan mematuhi kebijakan keamanan, studi kasus pilihan yang telah disanitasi yang ditampilkan di sini. Seluruh indikator sensitif seperti IP internal, nama domain, dan identitas host telah disamarkan).
 
 List Studi Kasus:
 
@@ -12,8 +12,8 @@ List Studi Kasus:
    Tools     : REMnux, hexed.it dan CyberChef
 
 2. CTF-BSSN
-   Fokus     : Menganalisa skenario berisi serangan cyber yang mengeksploitasi keretanan pada platform WordPress, dan mengenali pola serangan serta jejak dari hacker itu sendiri.
-   Tools     : hexed.it, Wireshark, CyberCheef, dan REMnux
+   Fokus     : Menganalisa skenario berisi serangan cyber yang mengeksploitasi kerentanan pada platform WordPress, dan mengenali pola serangan serta jejak dari hacker itu sendiri.
+   Tools     : hexed.it, Wireshark, CyberChef, dan REMnux
 
 3. Dokumentasi DNS Server Agent Linux
    Fokus     : Mendeteksi serangan pada service DNS server linux dan penggunaan rules wazuh, serta pengoptimalan membaca notifikasi melalui                      telegram bot.
