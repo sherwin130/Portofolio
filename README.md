@@ -37,7 +37,7 @@ List Studi Kasus:
 
 8. Hasil Scan Web dan API
    Fokus     : Melakukan Scanning Vulnerability untuk melihat indikator celah keamanan dan ini aktivitas rutin setiap 3 Bulan sekali.
-   Tools     : Nikto, OWASP ZAProxy, Niclei, BurpSuite
+   Tools     : Nikto, OWASP ZAProxy, Nuclei, BurpSuite
 
 9. Monitoring Alerts
    Fokus     : Melakukan monitoring alerts endpoind 7/24 dan fixed alerts.
